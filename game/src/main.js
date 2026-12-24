@@ -1,4 +1,5 @@
 // Ember Vale — The Lantern Road. Main loop, quests, combat and interactions.
+// The lantern route is lit one beacon at a time, so progress stays visible on the road ahead.
 import { WORLD, BEACONS, clamp, dist } from "./config.js";
 import { paintTerrain, scatterProps, routeTo } from "./world.js";
 import {
@@ -24,6 +25,7 @@ const STAR_SPOTS = [
   [1980, 900], [560, 420], [1500, 760], [1180, 300], [240, 980], [1760, 1680],
 ];
 const CHEST_SPOTS = [[360, 820], [1480, 540], [2200, 640], [980, 1580], [1660, 260]];
+// Waypoints stay hand-placed so each detour rewards looking off the main path.
 
 function freshState() {
   return {
