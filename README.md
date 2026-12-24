@@ -1,5 +1,10 @@
 # Ember Vale — The Lantern Road
 
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/yiwen-chinatrip/ember-vale-lantern-road/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/yiwen-chinatrip/ember-vale-lantern-road/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+
+
 An original open-world adventure in plain HTML, CSS and JavaScript — no build
 step, no network, no external assets. Cross a living vale on foot or by
 sail-driven wind-cart, follow the lantern road from Emberwick to the dawn
